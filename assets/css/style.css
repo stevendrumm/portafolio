@@ -313,6 +313,12 @@ html, body {
     margin: 0 0 15px;
 }
 
+.section-skills .skill h4 {
+    min-height: 2.4em;
+    display: flex;
+    align-items: flex-end;
+}
+
 .progress {
     height: 15px;
     margin-bottom: 0;
